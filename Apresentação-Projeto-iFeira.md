@@ -1,0 +1,12 @@
+
+## iFeira:
+Somos uma empresa que busca modernizar o meio de como as feiras funcionam, com o passar dos anos notamos uma evolução em todo o mundo, mas existem algumas coisas que ainda se mantém arcaicas, como a feira, por isso a ideia do aplicativo "iFeira", para juntos podermos modernizar este comércio. 
+
+## Lucas Lubiani Bolorino:
+Sempre gostei muito de tecnologia, mas nunca tive um grande interesse em trabalhar nesta área, minha vontade era estudar Arquitetura e Urbanismo, mas com o tempo acabei conhecendo mais da área e do curso e acabei me apaixonando e me interessando muito mais por essa área. Entre as linguagens de programação que eu mais tenho interesse são HTML e CSS.
+
+## Gabriel Rogato Spurio:
+Sempre fui muito interessado na área da tecnologia, e começando a faculdade de Sistemas de Informação acabei me interessando ainda mais, principalmente por Python, Html e CSS, atualmente faço estágio em uma empresa chamada InfoPrice na área de operações, atualizo e preencho o banco de dados da empresa com base nos dados coletados pelos pesquisadores de campo, mas tenho muita vontade de trabalhar na área de desenvolvimento em Front-End, BI e na área de gestão de projetos.
+
+## Gustavo Rodrigues Lopes:
+Tenho 19 anos, e sempre fui fissurado por tecnologia e decidi fazer sistemas de informação, depois de entrar na faculdade adorei conhecer mais da linguagem Java e é a linguagem que mais me chama atenção.
