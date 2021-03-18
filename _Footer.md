@@ -1,1 +1,0 @@
-file:///C:/Users/lucas/Desktop/Diagrama.png
