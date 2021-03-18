@@ -12,6 +12,6 @@ Sempre fui muito interessado na área da tecnologia, e começando a faculdade de
 Tenho 19 anos, e sempre fui fissurado por tecnologia e decidi fazer sistemas de informação, depois de entrar na faculdade adorei conhecer mais da linguagem Java e é a linguagem que mais me chama atenção.
 
 ## Modelo de Negócios - Processos: Diagrama de Atividades
-## CLIQUE PARA VER O VIDEO EXPLICATIVO!!!
+## CLIQUE NA IMAGEM PARA VER O VIDEO EXPLICATIVO!!!
 [![Video Diagrama](https://user-images.githubusercontent.com/64599527/111702407-f8d26f80-881a-11eb-8e1b-093f267a304e.png)](https://user-images.githubusercontent.com/64599527/111707736-5ec2f500-8823-11eb-8acc-615e9b6e0ee6.mp4)
 
