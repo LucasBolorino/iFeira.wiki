@@ -15,5 +15,8 @@ Tenho 19 anos, e sempre fui fissurado por tecnologia e decidi fazer sistemas de 
 ## CLIQUE NA IMAGEM PARA VER O VIDEO EXPLICATIVO!!!
 [![Video Diagrama](https://user-images.githubusercontent.com/64599527/111702407-f8d26f80-881a-11eb-8e1b-093f267a304e.png)](https://user-images.githubusercontent.com/64599527/111707736-5ec2f500-8823-11eb-8acc-615e9b6e0ee6.mp4)
 
-## Modelo de Negócios - Domínio
+## Modelo de Negócios - Domínio:
+![modelo_de_negocios_-_dominio](https://user-images.githubusercontent.com/64599527/112773756-94c75c80-900d-11eb-82e3-ba6dfdea97e6.png)
+
+
 
