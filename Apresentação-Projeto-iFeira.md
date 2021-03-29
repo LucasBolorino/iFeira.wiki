@@ -17,6 +17,7 @@ Tenho 19 anos, e sempre fui fissurado por tecnologia e decidi fazer sistemas de 
 
 ## Modelo de Negócios - Domínio:
 ![modelo_de_negocios_-_dominio](https://user-images.githubusercontent.com/64599527/112773756-94c75c80-900d-11eb-82e3-ba6dfdea97e6.png)
+Na nossa modelagem de domínio, mostramos como funciona um pouco do nosso aplicativo, desde a parte a do pedido até a entrega do produto solicitado pelo cliente. Pela imagem é possível ver todas as etapas que são feitas desde o inicio do processo até o final do processo.
 
 
 
