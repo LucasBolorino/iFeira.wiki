@@ -19,5 +19,7 @@ Tenho 19 anos, e sempre fui fissurado por tecnologia e decidi fazer sistemas de 
 ![modelo_de_negocios_-_dominio](https://user-images.githubusercontent.com/64599527/112773756-94c75c80-900d-11eb-82e3-ba6dfdea97e6.png)
 Na nossa modelagem de domínio, mostramos como funciona um pouco do nosso aplicativo, desde a parte a do pedido até a entrega do produto solicitado pelo cliente. Pela imagem é possível ver todas as etapas que são feitas desde o inicio do processo até o final do processo.
 
+## Ciclo de Vida da Entidade Pedido - Diagrama de Pedido
+![cilco_de_vida_da_entidade_-_pedido_-_diagrama_de_estado](https://user-images.githubusercontent.com/64599527/113632248-2acc3a00-9641-11eb-9a5b-7953b69a4c58.png)
 
 
