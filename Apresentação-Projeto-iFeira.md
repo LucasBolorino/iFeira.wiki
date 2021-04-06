@@ -21,5 +21,6 @@ Na nossa modelagem de domínio, mostramos como funciona um pouco do nosso aplica
 
 ## Ciclo de Vida da Entidade Pedido - Diagrama de Pedido
 ![cilco_de_vida_da_entidade_-_pedido_-_diagrama_de_estado](https://user-images.githubusercontent.com/64599527/113632248-2acc3a00-9641-11eb-9a5b-7953b69a4c58.png)
+No Diagrama de Pedido, é possível ver todas as etapas desde que o pedido é realizado até o pedido ser entregue ao cliente.
 
 
