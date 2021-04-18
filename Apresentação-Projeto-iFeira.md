@@ -31,16 +31,16 @@ Identificamos seis casos de usos para os nossos três usuários que são o clien
 
 Realizamos um protótipo para os nossos três usuários principais do sistema. Fizemos a interação entre as telas o mais próximo do que seria na realidade o possível através da ferramenta Figma: https://www.figma.com/file/kUj6SoA7p11VAOKCbByxdD/Ifeira-DS2?node-id=0%3A1
 
-##Visão do Cliente:
+## Visão do Cliente:
 ![CLIENTE](https://user-images.githubusercontent.com/64599527/115163808-9bcc1280-a081-11eb-82af-1b2d851404e1.PNG)
 
-##Visão da Tenda/Feira:
+## Visão da Tenda/Feira:
 ![FEIRA_-_TENDA](https://user-images.githubusercontent.com/64599527/115163825-aedee280-a081-11eb-854b-d7506fed7e5b.PNG)
 
-##Visão do Entregador:
+## Visão do Entregador:
 ![ENTREGADOR](https://user-images.githubusercontent.com/64599527/115163839-c9b15700-a081-11eb-92b9-46a62f92e508.PNG)
 
-##Para navegar pelos usuário basta acessar esse menu ao lado esquerdo:
+## Para navegar pelos usuário basta acessar esse menu ao lado esquerdo:
 ![NAVEGAR](https://user-images.githubusercontent.com/64599527/115163866-e5b4f880-a081-11eb-9086-3f9160843e41.PNG)
 
 
