@@ -29,7 +29,7 @@ Identificamos seis casos de usos para os nossos três usuários que são o clien
 
 ## Protótipos:
 
-Realizamos um protótipo para os nossos três usuários principais do sistema. Fizemos a interação entre as telas o mais próximo do que seria na realidade o possível através da ferramenta Figma:https://www.figma.com/file/kUj6SoA7p11VAOKCbByxdD/Ifeira-DS2?node-id=0%3A1
+Realizamos um protótipo para os nossos três usuários principais do sistema. Fizemos a interação entre as telas o mais próximo do que seria na realidade o possível através da ferramenta Figma: https://www.figma.com/file/kUj6SoA7p11VAOKCbByxdD/Ifeira-DS2?node-id=0%3A1
 
 Visão do Cliente:
 ![CLIENTE](https://user-images.githubusercontent.com/64599527/115163808-9bcc1280-a081-11eb-82af-1b2d851404e1.PNG)
