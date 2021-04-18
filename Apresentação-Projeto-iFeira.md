@@ -30,6 +30,7 @@ Identificamos seis casos de usos para os nossos três usuários que são o clien
 ## Protótipos:
 
 Realizamos um protótipo para os nossos três usuários principais do sistema. Fizemos a interação entre as telas o mais próximo do que seria na realidade o possível através da ferramenta Figma. Aqui você pode conferir o nosso protótipo: https://www.figma.com/file/kUj6SoA7p11VAOKCbByxdD/Ifeira-DS2?node-id=0%3A1
+
 Aqui você pode conferir como a navegacao do nosso prototipo funciona: https://youtu.be/EM9SjGB0ID0
 
 ## Visão do Cliente:
