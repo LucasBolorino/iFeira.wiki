@@ -59,5 +59,14 @@ CDU05- Motoboy/Entregador, realiza o seu cadastro, assim ficando logado no siste
 
 CDU06- Finalização de uma entrega, o Motoboy/Entregador já cadastrado e logado no sistema, retira o pedido na tenda, confirmando que o pedido foi retirado, para assim levar até o cliente, aonde o cliente pode acompanhar no sistema aonde seu pedido se encontra, para assim que chegar em seu endereço o Motoboy/Entregador confirmar que o pedido foi entregue e o cliente deixar seu feedback sobre o produto.
 
+## Diagramas de Sequência Inicial:
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615012748525568/DiagramaSI_1.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615089243979866/DiagramaSI_2.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615118503968798/DiagramaSi_3.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615142800654346/DiagramaSi_4.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615161826410536/DiagramaSi_5.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/843615181291913226/DiagramaSi_6.png)
+
+
 
 
