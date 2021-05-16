@@ -44,9 +44,8 @@ Aqui você pode conferir como a navegacao do nosso prototipo funciona: https://y
 ![NAVEGAR](https://user-images.githubusercontent.com/64599527/115163866-e5b4f880-a081-11eb-9086-3f9160843e41.PNG)
 
 ## Casos de Uso:
-![](https://cdn.discordapp.com/attachments/694025070934360104/843611023495528468/Casos_de_uso.png)
 Em nosso projeto, identificamos no caso de uso principal de nosso sistema, pontos que fazem total diferença na experiência dos usuários. No total conseguimos identificar seis casos de uso para os nossos três tipos de usuários, que no caso são, Clientes, Tenda e Entregador. Podemos analisar isto no diagrama de casos de uso abaixo feito pela nossa equipe!
-
+![](https://cdn.discordapp.com/attachments/694025070934360104/843611023495528468/Casos_de_uso.png)
 
 
 
