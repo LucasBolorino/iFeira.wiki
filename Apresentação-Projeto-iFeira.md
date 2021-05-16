@@ -23,10 +23,6 @@ Na nossa modelagem de domínio, mostramos como funciona um pouco do nosso aplica
 ![cilco_de_vida_da_entidade_-_pedido_-_diagrama_de_estado](https://user-images.githubusercontent.com/64599527/113632248-2acc3a00-9641-11eb-9a5b-7953b69a4c58.png)
 No Diagrama de Pedido, é possível ver todas as etapas desde que o pedido é realizado até o pedido ser entregue ao cliente.
 
-## Casos de Uso:
-![Casos_de_uso](https://user-images.githubusercontent.com/64599527/115163773-59a2d100-a081-11eb-90a2-a730167048d5.png)
-Identificamos seis casos de usos para os nossos três usuários que são o cliente, a tenda/feira e o entregador, que apresentam as principais ações dos mesmos dentro do sistema.
-
 ## Protótipos:
 
 Realizamos um protótipo para os nossos três usuários principais do sistema. Fizemos a interação entre as telas o mais próximo do que seria na realidade o possível através da ferramenta Figma. 
