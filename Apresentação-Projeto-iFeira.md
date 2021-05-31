@@ -78,7 +78,11 @@ CDU06- Finalização de uma entrega, o Motoboy/Entregador já cadastrado e logad
 ## Modelo de Classes de Projeto:
 ![](https://cdn.discordapp.com/attachments/694025070934360104/848753878316351508/parte2.png)
 
+## Diagrama de Componentes:
+![](https://cdn.discordapp.com/attachments/694025070934360104/848967088291053588/1.png)
 
+## Diagrama de Pacotes:
+![](https://cdn.discordapp.com/attachments/694025070934360104/848967111728300062/2.png)
 
 
 
