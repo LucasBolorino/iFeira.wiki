@@ -67,6 +67,18 @@ CDU06- Finalização de uma entrega, o Motoboy/Entregador já cadastrado e logad
 ![](https://cdn.discordapp.com/attachments/694025070934360104/843615161826410536/DiagramaSi_5.png)
 ![](https://cdn.discordapp.com/attachments/694025070934360104/843615181291913226/DiagramaSi_6.png)
 
+## Diagramas de Sequência - Casos de Uso:
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753737823420436/1.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753766706315294/2.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753787425259550/3.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753811224526888/4.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753837108232222/5.png)
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753856971276328/6.png)
+
+## Modelo de Classes de Projeto:
+![](https://cdn.discordapp.com/attachments/694025070934360104/848753878316351508/parte2.png)
+
+
 
 
 
